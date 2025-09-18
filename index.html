@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manha Traders PTE. LTD - Electronics Showroom Singapore</title>
+    <meta name="description" content="Leading electronics showroom in Singapore specializing in new and refurbished laptops, desktops, monitors, and network equipment. Quality guaranteed.">
+    <meta name="keywords" content="electronics, laptops, computers, monitors, refurbished, Singapore, wholesale">
+    
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        h3 { font-size: 1.5rem; }
+        h4 { font-size: 1.25rem; }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.5;
+        }
+
+        /* Color Variables */
+        :root {
+            --primary-blue: #1e40af;
+            --secondary-blue: #3b82f6;
+            --accent-orange: #f97316;
+            --dark-gray: #374151;
+            --light-gray: #f3f4f6;
+            --white: #ffffff;
+            --success-green: #10b981;
+            --border-color: #e5e7eb;
+        }
+
+        /* Header Styles */
+        .header {
+            background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+            color: var(--white);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .header.scrolled {
+            padding: 0.5rem 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-menu a:hover {
+            color: var(--accent-orange);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-orange);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile Navigation */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(30, 64, 175, 0.9), rgba(59, 130, 246, 0.9)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23f1f5f9" width="1200" height="600"/><g fill="%23e2e8f0"><circle cx="200" cy="150" r="3"/><circle cx="400" cy="200" r="2"/><circle cx="600" cy="100" r="4"/><circle cx="800" cy="250" r="2"/><circle cx="1000" cy="180" r="3"/></g></svg>');
+            color: var(--white);
+            text-align: center;
+            padding: 150px 0 100px;
+            margin-top: 80px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            animation: slideInUp 1s ease;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            animation: slideInUp 1s ease 0.2s both;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-orange);
+            color: var(--white);
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            animation: slideInUp 1s ease 0.4s both;
+        }
+
+        .cta-button:hover {
+            background-color: #ea580c;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(249, 115, 22, 0.3);
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            color: var(--dark-gray);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .product-image {
+            height: 200px;
+            background: linear-gradient(45deg, #e2e8f0, #cbd5e1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary-blue);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .product-card:hover .product-image::before {
+            left: 100%;
+        }
+
+        .product-info {
+            padding: 25px;
+        }
+
+        .product-title {
+            color: var(--primary-blue);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-orange);
+            margin-bottom: 15px;
+        }
+
+        .product-specs {
+            color: var(--dark-gray);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .product-description {
+            color: #6b7280;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--success-green);
+            color: var(--white);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .stock-badge {
+            background: var(--accent-orange);
+        }
+
+        /* Refurbished Section */
+        .refurbished {
+            background: var(--light-gray);
+        }
+
+        .refurbished-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .refurbished-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 4px solid var(--success-green);
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+
+        .refurbished-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .refurbished-title {
+            color: var(--primary-blue);
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .refurbished-price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--accent-orange);
+            margin-bottom: 8px;
+        }
+
+        .stock-info {
+            color: var(--success-green);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .tested-guarantee {
+            display: inline-block;
+            background: var(--success-green);
+            color: var(--white);
+            padding: 3px 8px;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            color: var(--dark-gray);
+        }
+
+        .about-features {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .about-features li {
+            padding: 8px 0;
+            position: relative;
+            padding-left: 25px;
+        }
+
+        .about-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-green);
+            font-weight: bold;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 20px;
+            background: var(--light-gray);
+            border-radius: 10px;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-blue);
+            display: block;
+        }
+
+        .stat-label {
+            color: var(--dark-gray);
+            font-size: 0.9rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info h3 {
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .contact-icon {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .contact-details h4 {
+            margin-bottom: 5px;
+            color: var(--accent-orange);
+        }
+
+        .contact-details p {
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        .map-container {
+            border-radius: 10px;
+            overflow: hidden;
+            height: 300px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            filter: grayscale(30%);
+            transition: filter 0.3s ease;
+        }
+
+        .map-container:hover iframe {
+            filter: grayscale(0%);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        /* Animations */
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--primary-blue);
+                flex-direction: column;
+                gap: 0;
+                padding: 20px 0;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .nav-menu a {
+                padding: 10px 20px;
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .product-grid,
+            .refurbished-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 0 15px;
+            }
+
+            .section {
+                padding: 60px 0;
+            }
+
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.8rem; }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 120px 0 80px;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .product-card,
+            .refurbished-card {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#home" class="logo">Manha Traders PTE. LTD</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#new-products">New Products</a></li>
+                    <li><a href="#refurbished">Refurbished</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Premium Electronics Showroom</h1>
+                <p class="hero-subtitle">Discover the latest technology and quality refurbished electronics at unbeatable prices in Singapore</p>
+                <a href="#new-products" class="cta-button">Explore Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Products Section -->
+    <section class="section" id="new-products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">New Products</h2>
+                <p class="section-subtitle">Latest technology with full warranty and manufacturer support</p>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Laptops -->
+                <div class="product-card">
+                    <div class="product-image">💻</div>
+                    <div class="badge">New Arrival</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Dell XPS 13 Plus</h3>
+                        <div class="product-price">S$2,899.00</div>
+                        <div class="product-specs">Intel i7-1360P | 16GB LPDDR5 | 512GB SSD | 13.4" OLED</div>
+                        <p class="product-description">Ultra-premium laptop with stunning OLED display and lightning-fast performance.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">💻</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Lenovo ThinkPad X1 Carbon</h3>
+                        <div class="product-price">S$3,299.00</div>
+                        <div class="product-specs">Intel i7-1365U | 32GB RAM | 1TB SSD | 14" 2K Touch</div>
+                        <p class="product-description">Business-grade laptop with exceptional durability and security features.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">💻</div>
+                    <div class="product-info">
+                        <h3 class="product-title">HP Spectre x360</h3>
+                        <div class="product-price">S$2,199.00</div>
+                        <div class="product-specs">Intel i5-1335U | 16GB RAM | 512GB SSD | 13.5" Touch</div>
+                        <p class="product-description">Versatile 2-in-1 convertible with premium design and all-day battery life.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">💻</div>
+                    <div class="product-info">
+                        <h3 class="product-title">ASUS ROG Zephyrus G14</h3>
+                        <div class="product-price">S$2,799.00</div>
+                        <div class="product-specs">AMD Ryzen 9 7940HS | 32GB RAM | 1TB SSD | RTX 4060</div>
+                        <p class="product-description">High-performance gaming laptop in a compact, portable design.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">💻</div>
+                    <div class="product-info">
+                        <h3 class="product-title">MacBook Air M2</h3>
+                        <div class="product-price">S$1,899.00</div>
+                        <div class="product-specs">Apple M2 Chip | 16GB RAM | 256GB SSD | 13.6" Retina</div>
+                        <p class="product-description">Revolutionary Apple silicon delivers incredible performance and efficiency.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">💻</div>
+                    <div class="product-info">
+                        <h3 class="product-title">MSI Creator Z16P</h3>
+                        <div class="product-price">S$4,199.00</div>
+                        <div class="product-specs">Intel i9-12900H | 32GB RAM | 2TB SSD | RTX 3080 Ti</div>
+                        <p class="product-description">Professional workstation laptop for creators and content professionals.</p>
+                    </div>
+                </div>
+
+                <!-- Desktops -->
+                <div class="product-card">
+                    <div class="product-image">🖥️</div>
+                    <div class="product-info">
+                        <h3 class="product-title">HP Elite Desktop 800 G9</h3>
+                        <div class="product-price">S$1,599.00</div>
+                        <div class="product-specs">Intel i7-12700 | 16GB RAM | 512GB SSD | Windows 11 Pro</div>
+                        <p class="product-description">Reliable business desktop with enterprise-grade security and performance.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">🖥️</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Dell OptiPlex 7090</h3>
+                        <div class="product-price">S$1,299.00</div>
+                        <div class="product-specs">Intel i5-11500 | 8GB RAM | 256GB SSD | Micro Tower</div>
+                        <p class="product-description">Compact and efficient desktop perfect for office environments.</p>
+                    </div>
+                </div>
+
+                <!-- Monitors -->
+                <div class="product-card">
+                    <div class="product-image">🖥️</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Dell UltraSharp U2723QE</h3>
+                        <div class="product-price">S$899.00</div>
+                        <div class="product-specs">27" 4K IPS | USB-C Hub | Height Adjustable | 5ms</div>
+                        <p class="product-description">Professional 4K monitor with excellent color accuracy and connectivity.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">🖥️</div>
+                    <div class="product-info">
+                        <h3 class="product-title">LG 34WP65C-B</h3>
+                        <div class="product-price">S$599.00</div>
+                        <div class="product-specs">34" Ultrawide | 1440p | Curved | HDR10 | USB-C</div>
+                        <p class="product-description">Immersive ultrawide monitor perfect for productivity and entertainment.</p>
+                    </div>
+                </div>
+
+                <!-- Network Components -->
+                <div class="product-card">
+                    <div class="product-image">📡</div>
+                    <div class="product-info">
+                        <h3 class="product-title">ASUS AX6000 Router</h3>
+                        <div class="product-price">S$499.00</div>
+                        <div class="product-specs">WiFi 6 | Dual Band | 8 Antennas | Gaming Mode</div>
+                        <p class="product-description">High-performance router with advanced features for gaming and streaming.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">🔗</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Netgear 24-Port Switch</h3>
+                        <div class="product-price">S$389.00</div>
+                        <div class="product-specs">Gigabit Ethernet | Unmanaged | Plug & Play | Metal Case</div>
+                        <p class="product-description">Reliable network switch for expanding your wired network connections.</p>
+                    </div>
+                </div>
+
+                <!-- Webcams -->
+                <div class="product-card">
+                    <div class="product-image">📹</div>
+                    <div class="product-info">
+                        <h3 class="product-title">Logitech Brio 4K</h3>
+                        <div class="product-price">S$299.00</div>
+                        <div class="product-specs">4K Ultra HD | Auto Focus | HDR | Noise Reduction</div>
+                        <p class="product-description">Professional 4K webcam with advanced features for content creators.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Refurbished Products Section -->
+    <section class="section refurbished" id="refurbished">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Refurbished Products</h2>
+                <p class="section-subtitle">Quality tested equipment with warranty - great value for money</p>
+            </div>
+            
+            <div class="refurbished-grid">
+                <div class="refurbished-card">
+                    <h3 class="refurbished-title">
+                        💻 Dell Latitude 7430 i5 Laptops
+                        <span class="tested-guarantee">Tested Working</span>
+                    </h3>
+                    <div class="refurbished-price">S$320.00</div>
+                    <div class="stock-info">📦 20 Units Available</div>
+                    <p class="product-description">12th Gen Intel i5 • 16GB RAM • 256GB SSD • Includes Adapters</p>
+                </div>
+
+                <div class="refurbished-card">
+                    <h3 class="refurbished-title">
+                        💻 i5 Laptops (6th Gen)
+                        <span class="tested-guarantee">Tested Working</span>
+                    </h3>
+                    <div class="refurbished-price">S$155.00</div>
+                    <div class="stock-info">📦 15 Units Available</div>
+                    <p class="product-description">6th Gen Intel i5 • 4-16GB RAM • 120GB SSD-500GB HDD • Includes Adapters</p>
+                </div>
+
+                <div class="refurbished-card">
+                    <h3 class="refurbished-title">
+                        💻 i5 Laptops (7th Gen)
+                        <span class="tested-guarantee">Tested Working</span>
+                    </h3>
+                    <div class="refurbished-price">S$170.00</div>
+                    <div class="stock-info">📦 35 Units Available</div>
+                    <p class="product-description">7th Gen Intel i5 • 4-8GB RAM • 120GB SSD-500GB HDD • Includes Adapters</p>
+                </div>
+
+                <div class="refurbished-card">
+                    <h3 class="refurbished-title">
+                        🖥️ i7 Desktop Computers
+                        <span class="tested-guarantee">Tested Working</span>
+                    </h3>
+                    <div class="refurbished-price">S$172.84</div>
+                    <div class="stock-info">📦 30 Units Available</div>
+                    <p class="product-description">7th Gen Intel i7 • 8GB RAM • 120-512GB SSD • Perfect for Office Use</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Manha Traders</h2>
+                <p class="section-subtitle">Your trusted electronics partner in Singapore</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Manha Traders PTE. LTD has been Singapore's premier electronics showroom, specializing in both brand new and carefully refurbished electronic equipment. We pride ourselves on offering the latest technology at competitive prices while maintaining the highest standards of quality and customer service.</p>
+                    
+                    <ul class="about-features">
+                        <li>Extensive range of new and refurbished electronics</li>
+                        <li>All refurbished items are thoroughly tested and guaranteed</li>
+                        <li>Competitive pricing with transparent cost structure</li>
+                        <li>Expert technical support and consultation</li>
+                        <li>Convenient location in the heart of Singapore</li>
+                        <li>Bulk purchase options for businesses and institutions</li>
+                    </ul>
+                    
+                    <p>Whether you're looking for the latest laptop, a reliable desktop computer, or quality networking equipment, we have the expertise and inventory to meet your needs. Our commitment to quality ensures that every product, new or refurbished, meets our strict standards before reaching our customers.</p>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <span class="stat-number">5000+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Products Available</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: white;">Get In Touch</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.9);">Visit our showroom or contact us for inquiries and bulk orders</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Address</h4>
+                            <p>41, CUFF ROAD<br>SINGAPORE (209751)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+65 8473 8483</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>manhatraderssg@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div class="contact-details">
+                            <h4>Business Hours</h4>
+                            <p>Mon-Sat: 9:00 AM - 7:00 PM<br>Sunday: 10:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.799311954745!2d103.84423831475406!3d1.2966426990637!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da19055555555%3A0x5555555555555555!2s41%20Cuff%20Rd%2C%20Singapore%20209751!5e0!3m2!1sen!2ssg!4v1640995200000!5m2!1sen!2ssg"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Manha Traders PTE. LTD. All rights reserved. | Electronics Showroom Singapore</p>
+        </div>
+    </footer>
+
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    navMenu.classList.remove('active');
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all product cards and sections
+        document.querySelectorAll('.product-card, .refurbished-card, .section').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Counter animation for stats
+        function animateCounter(element, target, duration = 2000) {
+            let start = 0;
+            const increment = target / (duration / 16);
+            
+            function updateCounter() {
+                start += increment;
+                if (start < target) {
+                    element.textContent = Math.floor(start) + (element.textContent.includes('%') ? '%' : '+');
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target + (element.textContent.includes('%') ? '%' : '+');
+                }
+            }
+            updateCounter();
+        }
+
+        // Trigger counter animation when stats section is visible
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statNumbers = entry.target.querySelectorAll('.stat-number');
+                    statNumbers.forEach(stat => {
+                        const target = parseInt(stat.textContent);
+                        animateCounter(stat, target);
+                    });
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        const statsSection = document.querySelector('.about-stats');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        // Add loading animation to page
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '1';
+            document.body.style.transform = 'translateY(0)';
+        });
+
+        // Initialize page load styles
+        document.body.style.opacity = '0';
+        document.body.style.transform = 'translateY(20px)';
+        document.body.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    </script>
+</body>
+</html>
