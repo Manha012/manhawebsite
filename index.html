@@ -56,7 +56,7 @@
             background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
             color: var(--white);
             padding: 1rem 0;
-            position: fixed;
+            position: sticky;
             width: 100%;
             top: 0;
             z-index: 1000;
@@ -347,7 +347,7 @@
 
         /* About Section */
         .about-content {
-            display: grid;
+            display: flex;
             grid-template-columns: 1fr 1fr;
             gap: 50px;
             align-items: center;
@@ -568,7 +568,7 @@
     <header class="header" id="header">
         <div class="container">
             <nav class="nav">
-                <a href="#home" class="logo">Manha Traders PTE. LTD</a>
+                <a href="#home" class="logo">Manha Traders</a>
                 <ul class="nav-menu" id="navMenu">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#new-products">New Products</a></li>
@@ -607,7 +607,7 @@
                     <div class="badge">New Arrival</div>
                     <div class="product-info">
                         <h3 class="product-title">Dell XPS 13 Plus</h3>
-                        <div class="product-price">S$2,899.00</div>
+                        <div class="product-price">$2,899.00</div>
                         <div class="product-specs">Intel i7-1360P | 16GB LPDDR5 | 512GB SSD | 13.4" OLED</div>
                         <p class="product-description">Ultra-premium laptop with stunning OLED display and lightning-fast performance.</p>
                     </div>
@@ -617,7 +617,7 @@
                     <div class="product-image">💻</div>
                     <div class="product-info">
                         <h3 class="product-title">Lenovo ThinkPad X1 Carbon</h3>
-                        <div class="product-price">S$3,299.00</div>
+                        <div class="product-price">$3,299.00</div>
                         <div class="product-specs">Intel i7-1365U | 32GB RAM | 1TB SSD | 14" 2K Touch</div>
                         <p class="product-description">Business-grade laptop with exceptional durability and security features.</p>
                     </div>
@@ -627,7 +627,7 @@
                     <div class="product-image">💻</div>
                     <div class="product-info">
                         <h3 class="product-title">HP Spectre x360</h3>
-                        <div class="product-price">S$2,199.00</div>
+                        <div class="product-price">$2,199.00</div>
                         <div class="product-specs">Intel i5-1335U | 16GB RAM | 512GB SSD | 13.5" Touch</div>
                         <p class="product-description">Versatile 2-in-1 convertible with premium design and all-day battery life.</p>
                     </div>
@@ -637,7 +637,7 @@
                     <div class="product-image">💻</div>
                     <div class="product-info">
                         <h3 class="product-title">ASUS ROG Zephyrus G14</h3>
-                        <div class="product-price">S$2,799.00</div>
+                        <div class="product-price">$2,799.00</div>
                         <div class="product-specs">AMD Ryzen 9 7940HS | 32GB RAM | 1TB SSD | RTX 4060</div>
                         <p class="product-description">High-performance gaming laptop in a compact, portable design.</p>
                     </div>
@@ -647,7 +647,7 @@
                     <div class="product-image">💻</div>
                     <div class="product-info">
                         <h3 class="product-title">MacBook Air M2</h3>
-                        <div class="product-price">S$1,899.00</div>
+                        <div class="product-price">$1,899.00</div>
                         <div class="product-specs">Apple M2 Chip | 16GB RAM | 256GB SSD | 13.6" Retina</div>
                         <p class="product-description">Revolutionary Apple silicon delivers incredible performance and efficiency.</p>
                     </div>
@@ -657,7 +657,7 @@
                     <div class="product-image">💻</div>
                     <div class="product-info">
                         <h3 class="product-title">MSI Creator Z16P</h3>
-                        <div class="product-price">S$4,199.00</div>
+                        <div class="product-price">$4,199.00</div>
                         <div class="product-specs">Intel i9-12900H | 32GB RAM | 2TB SSD | RTX 3080 Ti</div>
                         <p class="product-description">Professional workstation laptop for creators and content professionals.</p>
                     </div>
@@ -668,7 +668,7 @@
                     <div class="product-image">🖥️</div>
                     <div class="product-info">
                         <h3 class="product-title">HP Elite Desktop 800 G9</h3>
-                        <div class="product-price">S$1,599.00</div>
+                        <div class="product-price">$1,599.00</div>
                         <div class="product-specs">Intel i7-12700 | 16GB RAM | 512GB SSD | Windows 11 Pro</div>
                         <p class="product-description">Reliable business desktop with enterprise-grade security and performance.</p>
                     </div>
@@ -678,7 +678,7 @@
                     <div class="product-image">🖥️</div>
                     <div class="product-info">
                         <h3 class="product-title">Dell OptiPlex 7090</h3>
-                        <div class="product-price">S$1,299.00</div>
+                        <div class="product-price">$1,299.00</div>
                         <div class="product-specs">Intel i5-11500 | 8GB RAM | 256GB SSD | Micro Tower</div>
                         <p class="product-description">Compact and efficient desktop perfect for office environments.</p>
                     </div>
@@ -689,7 +689,7 @@
                     <div class="product-image">🖥️</div>
                     <div class="product-info">
                         <h3 class="product-title">Dell UltraSharp U2723QE</h3>
-                        <div class="product-price">S$899.00</div>
+                        <div class="product-price">$899.00</div>
                         <div class="product-specs">27" 4K IPS | USB-C Hub | Height Adjustable | 5ms</div>
                         <p class="product-description">Professional 4K monitor with excellent color accuracy and connectivity.</p>
                     </div>
@@ -699,7 +699,7 @@
                     <div class="product-image">🖥️</div>
                     <div class="product-info">
                         <h3 class="product-title">LG 34WP65C-B</h3>
-                        <div class="product-price">S$599.00</div>
+                        <div class="product-price">$599.00</div>
                         <div class="product-specs">34" Ultrawide | 1440p | Curved | HDR10 | USB-C</div>
                         <p class="product-description">Immersive ultrawide monitor perfect for productivity and entertainment.</p>
                     </div>
@@ -710,7 +710,7 @@
                     <div class="product-image">📡</div>
                     <div class="product-info">
                         <h3 class="product-title">ASUS AX6000 Router</h3>
-                        <div class="product-price">S$499.00</div>
+                        <div class="product-price">$499.00</div>
                         <div class="product-specs">WiFi 6 | Dual Band | 8 Antennas | Gaming Mode</div>
                         <p class="product-description">High-performance router with advanced features for gaming and streaming.</p>
                     </div>
@@ -720,7 +720,7 @@
                     <div class="product-image">🔗</div>
                     <div class="product-info">
                         <h3 class="product-title">Netgear 24-Port Switch</h3>
-                        <div class="product-price">S$389.00</div>
+                        <div class="product-price">$389.00</div>
                         <div class="product-specs">Gigabit Ethernet | Unmanaged | Plug & Play | Metal Case</div>
                         <p class="product-description">Reliable network switch for expanding your wired network connections.</p>
                     </div>
@@ -731,7 +731,7 @@
                     <div class="product-image">📹</div>
                     <div class="product-info">
                         <h3 class="product-title">Logitech Brio 4K</h3>
-                        <div class="product-price">S$299.00</div>
+                        <div class="product-price">$299.00</div>
                         <div class="product-specs">4K Ultra HD | Auto Focus | HDR | Noise Reduction</div>
                         <p class="product-description">Professional 4K webcam with advanced features for content creators.</p>
                     </div>
@@ -754,7 +754,7 @@
                         💻 Dell Latitude 7430 i5 Laptops
                         <span class="tested-guarantee">Tested Working</span>
                     </h3>
-                    <div class="refurbished-price">S$320.00</div>
+                    <div class="refurbished-price">$320.00</div>
                     <div class="stock-info">📦 20 Units Available</div>
                     <p class="product-description">12th Gen Intel i5 • 16GB RAM • 256GB SSD • Includes Adapters</p>
                 </div>
@@ -764,7 +764,7 @@
                         💻 i5 Laptops (6th Gen)
                         <span class="tested-guarantee">Tested Working</span>
                     </h3>
-                    <div class="refurbished-price">S$155.00</div>
+                    <div class="refurbished-price">$155.00</div>
                     <div class="stock-info">📦 15 Units Available</div>
                     <p class="product-description">6th Gen Intel i5 • 4-16GB RAM • 120GB SSD-500GB HDD • Includes Adapters</p>
                 </div>
@@ -774,7 +774,7 @@
                         💻 i5 Laptops (7th Gen)
                         <span class="tested-guarantee">Tested Working</span>
                     </h3>
-                    <div class="refurbished-price">S$170.00</div>
+                    <div class="refurbished-price">$170.00</div>
                     <div class="stock-info">📦 35 Units Available</div>
                     <p class="product-description">7th Gen Intel i5 • 4-8GB RAM • 120GB SSD-500GB HDD • Includes Adapters</p>
                 </div>
@@ -784,7 +784,7 @@
                         🖥️ i7 Desktop Computers
                         <span class="tested-guarantee">Tested Working</span>
                     </h3>
-                    <div class="refurbished-price">S$172.84</div>
+                    <div class="refurbished-price">$172.84</div>
                     <div class="stock-info">📦 30 Units Available</div>
                     <p class="product-description">7th Gen Intel i7 • 8GB RAM • 120-512GB SSD • Perfect for Office Use</p>
                 </div>
@@ -816,7 +816,7 @@
                     <p>Whether you're looking for the latest laptop, a reliable desktop computer, or quality networking equipment, we have the expertise and inventory to meet your needs. Our commitment to quality ensures that every product, new or refurbished, meets our strict standards before reaching our customers.</p>
                 </div>
                 
-                <div class="about-stats">
+                <!-- <div class="about-stats">
                     <div class="stat-box">
                         <span class="stat-number">5000+</span>
                         <span class="stat-label">Happy Customers</span>
@@ -833,7 +833,7 @@
                         <span class="stat-number">98%</span>
                         <span class="stat-label">Satisfaction Rate</span>
                     </div>
-                </div>
+                </div> -->
             </div>
         </div>
     </section>
@@ -862,7 +862,7 @@
                         <div class="contact-icon">📞</div>
                         <div class="contact-details">
                             <h4>Phone</h4>
-                            <p>+65 8473 8483</p>
+                            <p>+65 9355 0727</p>
                         </div>
                     </div>
                     
@@ -874,13 +874,13 @@
                         </div>
                     </div>
                     
-                    <div class="contact-item">
+                    <!-- <div class="contact-item">
                         <div class="contact-icon">🕒</div>
                         <div class="contact-details">
                             <h4>Business Hours</h4>
                             <p>Mon-Sat: 9:00 AM - 7:00 PM<br>Sunday: 10:00 AM - 5:00 PM</p>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
                 
                 <div class="map-container">
@@ -898,7 +898,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 Manha Traders PTE. LTD. All rights reserved. | Electronics Showroom Singapore</p>
+            <p>&copy; 2025 Manha Traders PTE. LTD. All rights reserved. | Electronics Showroom Singapore</p>
         </div>
     </footer>
 
